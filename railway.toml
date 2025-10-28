@@ -1,0 +1,3 @@
+version: 2
+deploy:
+  start: python apps_monitor.py
